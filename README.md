@@ -1,5 +1,11 @@
 # Yamux
 
+This fork preserves the Yamux changes used by [Piko](https://github.com/dragonflydb/piko).
+It is based on `github.com/andydunstall/yamux` v0.1.6
+([`4e05e5a`](https://github.com/dragonflydb/yamux/commit/4e05e5a4fe0c04061fb63ea5640e46fbdf3c7fda)).
+Calling `GoAway` unblocks pending accepts so Piko can stop accepting new
+connections while existing streams finish.
+
 Yamux (Yet another Multiplexer) is a multiplexing library for Golang.
 It relies on an underlying connection to provide reliability
 and ordering, such as TCP or Unix domain sockets, and provides
@@ -22,7 +28,7 @@ Yamux features include:
 
 ## Documentation
 
-For complete documentation, see the associated [Godoc](http://godoc.org/github.com/hashicorp/yamux).
+For complete documentation, see the associated [Go documentation](https://pkg.go.dev/github.com/dragonflydb/yamux).
 
 ## Specification
 
